@@ -8,9 +8,9 @@ class Series(BaseModel):
 
     Note:
     numbers is a list[str]
-        - ["1"] Book number 1 of series
-        - ["1", "2"] Books ond and two of series
-        - ["3", "5"] Books 3, 4 and 5 of series
+        ["1"] Book number 1 of series
+        ["1", "2"] Books ond and two of series
+        ["3", "5"] Books 3, 4 and 5 of series
     """
 
     name: str

@@ -20,7 +20,7 @@ class Author(BaseModel):
     The Author may have a nom de plume.
 
     Goodreads Data:
-        The way that Goodreads exports its data is not very well organised.
+        The way that Goodreads exports its data is not very well-organised.
         A "best effort" has been made to resolve data issues.
 
     Attributes:
@@ -129,14 +129,18 @@ class Author(BaseModel):
     @computed_field
     @property
     def is_pen_name(self) -> bool:
+        """
+        Returns: True if the Author's nom is in the Pen Name
+        """
         return self.pen_name is not None
 
     @computed_field
     @property
     def real_name(self) -> str:
-        if self.pen_name:
-            return self.name
-        return self.name
+        """
+        Returns: The authors real name
+        """
+        return self.name or ""
 
     @computed_field
     @property
@@ -145,8 +149,6 @@ class Author(BaseModel):
         Generates a slug string format: 'last-first' using active name.
         Active name will either be the Author's nom de plume or their real name
 
-        Returns:
-            str: The string will be formatted suitable for the web
         """
         if self.pen_name:
             parts: list[str] = self.pen_name.split()
