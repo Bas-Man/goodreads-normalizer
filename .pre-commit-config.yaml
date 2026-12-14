@@ -9,12 +9,12 @@ repos:
       - id: check-ast # Validates Python abstract syntax trees
 
   - repo: https://github.com/astral-sh/uv-pre-commit
-    rev: 0.13.8
+    rev: 0.13.15
     hooks:
       - id: uv-lock
 
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.17.5
+    rev: v0.17.7
     hooks:
       - id: ruff # Lints Python code (replaces Flake8, Autoflake)
         args: [--fix] # Automatically fix fixable lint errors
