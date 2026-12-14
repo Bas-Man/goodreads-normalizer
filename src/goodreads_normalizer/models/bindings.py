@@ -24,7 +24,7 @@ class BindingFormat(Enum):
                 (e.g. "Audible Audio", "MP3 CD", "Kindle Edition").
 
         Returns:
-            The matching BindingFormat, or UNKNOWN if unrecognized.
+            The matching BindingFormat, or UNKNOWN if unrecognised.
         """
         if binding is None:
             return cls.UNKNOWN
@@ -66,5 +66,5 @@ class BindingFormat(Enum):
 
     @property
     def is_ebook(self) -> bool:
-        """Whether this binding format represents a Ebook."""
+        """Whether this binding format represents an Ebook."""
         return self is BindingFormat.EBOOK
