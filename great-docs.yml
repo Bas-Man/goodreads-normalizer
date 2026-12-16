@@ -126,11 +126,13 @@ jupyter: python3
 # CLI Documentation
 # -----------------
 cli:
-  enabled: true              # Enable CLI documentation
-  module: goodreads_normalizer.cli.main     # Module containing Click commands
-  name:  click_app                 # Name of the Click command object
+  enabled: true # Enable CLI documentation
+  module: goodreads_normalizer.cli.main # Module containing Click commands
+  name: click_app # Name of the Click command object
 
 versions:
+  - label: "0.2.0"
+    tag: "v0.2.0"
+    latest: true
   - label: "0.1.0"
     tag: "v0.1.0"
-    latest: true
