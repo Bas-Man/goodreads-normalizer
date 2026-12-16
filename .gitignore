@@ -11,6 +11,6 @@ wheels/
 
 
 # Great Docs versioned-build artifacts
-docs/_site/
-docs/.quarto/
-docs/_freeze/
+/docs/_site/
+/docs/.quarto/
+/docs/_freeze/
