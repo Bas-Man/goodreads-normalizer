@@ -28,7 +28,7 @@ def test_binding_audio(binding: str, binding_format: BindingFormat):
     assert binding_format.is_audiobook
 
 
-TEST_DATA_KINDLE = [("Kindle")]
+TEST_DATA_KINDLE = ["Kindle"]
 
 
 @pytest.mark.parametrize("binding", TEST_DATA_KINDLE)
@@ -37,8 +37,8 @@ def test_binding_kindle(binding: str):
 
 
 TEST_DATA_PAPERBACK = [
-    ("Paperback"),
-    ("Mass Market Paperback"),
+    "Paperback",
+    "Mass Market Paperback",
 ]
 
 
