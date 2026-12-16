@@ -14,3 +14,5 @@ wheels/
 /docs/_site/
 /docs/.quarto/
 /docs/_freeze/
+/docs/_quarto/
+/docs/.cache/
