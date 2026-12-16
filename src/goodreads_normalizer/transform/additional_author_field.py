@@ -35,15 +35,14 @@ def transform_author_additional_authors(
         additional_authors: list[str] = parse_additional_author(additional_author_field)
         for name in additional_authors:
             name = normalize_author_name(name)
+            if (name in TRANSLATORS) or (name in ILLUSTRATORS):
+                continue
             if not binding_format.is_audiobook:
                 if name not in TRANSLATORS:
                     authors.append(Author(name=name))
             else:
-                if (name in TRANSLATORS) or (name in ILLUSTRATORS):
-                    continue
-
                 # If Author name is in both Author and Additional_authors, then author narrated their own book
-                elif name == primary_author.name:
+                if name == primary_author.name:
                     narrators.append(Narrator(name=name))
                 # if name is a known author, and they are the first name in the additional_authors they are an author?
                 elif (

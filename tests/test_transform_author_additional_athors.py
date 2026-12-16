@@ -48,7 +48,7 @@ TEST_DATA = [
     ),
     (
         "Chugong",
-        "Hye Young Im, J. Torres",  # Tranlators
+        "Hye Young Im, J. Torres",  # Translators
         "Audible Audio",
         [Author(name="Chugong")],
         [],
@@ -58,6 +58,13 @@ TEST_DATA = [
         "Neil Richards",
         "Kindle Edition",
         [Author(name="Matthew Costello"), Author(name="Neil Richards")],
+        [],
+    ),
+    (
+        "Mark    Powers",
+        "Jim  Butcher, Carlos Gómez, Stjepan Šejić",
+        "Kindle Edition",
+        [Author(name="Mark Powers"), Author(name="Jim  Butcher")],
         [],
     ),
 ]
@@ -77,7 +84,5 @@ def test_transform_author_additional_authors(
     authors, narrators = transform_author_additional_authors(
         author_field, additional_author_field, binding
     )
-    assert narrators is not None
-    assert authors is not None
     assert authors == expected_author_list
     assert narrators == expected_narrator_list
