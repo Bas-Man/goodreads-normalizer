@@ -47,7 +47,7 @@ def test_binding_paperback(binding: str):
     assert BindingFormat.from_str(binding).is_paperback
 
 
-TEST_DATA_HARDCOVER = [("Hardcover")]
+TEST_DATA_HARDCOVER = ["Hardcover"]
 
 
 @pytest.mark.parametrize("binding", TEST_DATA_HARDCOVER)
