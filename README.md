@@ -152,6 +152,7 @@ from goodreads_normalizer import (
     Narrator,
 )
 ```
+
 ---
 
 ## What Gets Normalized?
@@ -189,6 +190,7 @@ Goodreads Normalizer currently supports:
 - Python 3.12
 - Python 3.13
 - Python 3.14
+- Python 3.15
 
 Support for newer Python releases will be added as they become available and are verified by the continuous integration (CI) workflow.
 
@@ -274,7 +276,7 @@ Documentation is built using **Great Docs**, which depends on **Quarto**.
 
 Before building the documentation, install Quarto by following the instructions at:
 
-https://quarto.org/docs/get-started/
+<https://quarto.org/docs/get-started/>
 
 Then install the documentation dependencies:
 
@@ -309,6 +311,7 @@ See the `LICENSE` file for details.
 This project would not be possible without the availability of Goodreads library exports and the work of the open-source Python community.
 
 ---
+
 ## Disclaimer
 
 This project is an independent utility and is not affiliated with Goodreads or Amazon.
