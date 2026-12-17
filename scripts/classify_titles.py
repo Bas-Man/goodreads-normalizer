@@ -1,6 +1,7 @@
 import csv
 from collections import Counter
 from pathlib import Path
+
 from goodreads_normalizer.parsers.regex_patterns import RULE_1, RULE_2, RULE_3, RULE_4
 
 # This is the primary Patter that handles book numbers using the '#' character

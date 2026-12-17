@@ -1,4 +1,33 @@
-## v0.1.1-test (2026-07-21)
+## v0.2.0 (2026-12-17)
+
+### Feat
+
+- **exceptions**: Define new exceptions for future use
+- **validation**: Initial work on validation
+- **transform**: Transform Additional Authors
+- **models**: Add BindingFormat
+- **models**: Add EDITOR and ILLUSTRATOR
+- **cli**: change some output to stderr
+- **data**: Add more narrators and translators
+- **data**: Add possible illustrators data set
+- **models**:  Add help contributor
+- **mapper**: add goodreads_mapper
+
+### Fix
+
+- **data**: add Travis Baldree back to AUTHORS
+
+### Refactor
+
+- **binding**: test string updated
+- **transform**: update additional author processing
+- **book**: Update how isbn functions work
+- **isbn**: Refactor isbn validation
+- **types**: Restructure code for types
+- **transform**: additional_author_field
+- extract Goodreads mapping from CSV parser
+
+## v0.1.2 (2026-07-21)
 
 ## v0.1.1 (2026-07-21)
 
